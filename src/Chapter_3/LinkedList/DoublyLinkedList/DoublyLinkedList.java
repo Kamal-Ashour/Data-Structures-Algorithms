@@ -27,8 +27,9 @@ public class DoublyLinkedList<T> {
             }
             temp.next = NewNode;
             NewNode.prev = temp;
+            size++;
         }
-        size++;
+
     }
 
     public void deleteFromBeginning() {
@@ -44,7 +45,7 @@ public class DoublyLinkedList<T> {
     }
 
     public void deleteFromEnd() {
-        if (head != null) {
+        if (head == null) {
             System.out.println(" |^_^|");
         } else if (head.next == null) {
             head = null;
@@ -78,6 +79,9 @@ public class DoublyLinkedList<T> {
             current.prev = current.next;
             current.next = temp;
             current = current.prev;
+        }
+        if (temp != null) {
+            head = temp.prev;
         }
 
     }
@@ -116,5 +120,50 @@ public class DoublyLinkedList<T> {
 
     public boolean isEmpty() {
         return size == 0;
+    }
+
+    public void clear() {
+        this.head = null;
+        this.size = 0;
+    }
+
+    public static void main(String[] args) {
+        DoublyLinkedList<String> NameList = new DoublyLinkedList<>();
+
+        System.out.println("------InsertAtBeginning-------");
+        System.out.println("Inserting at beginning: Ali");
+        NameList.InsertAtBeginning("Ali");
+        System.out.println("Inserting at beginning: Omar");
+        NameList.InsertAtBeginning("Omar");
+
+        System.out.println("------InsertAtEnd-------");
+        System.out.println("Inserting at end: Fadi");
+        NameList.InsertAtEnd("Fadi");
+        System.out.println("Inserting at end: Ahmad");
+        NameList.InsertAtEnd("Ahmad");
+
+        System.out.println("------IsEmpty-------");
+        System.out.println("List Is Empty : " + NameList.isEmpty());
+
+        System.out.println("------Size-------");
+        System.out.println("The Size Of List : " + NameList.getSize());
+
+        System.out.println("------Display-------");
+        NameList.display();
+
+        System.out.println("------DeleteFromBeginning-------");
+        System.out.println("Deleting from beginning...");
+        NameList.deleteFromBeginning();
+        NameList.display();
+
+        System.out.println("------DeleteFromEnd-------");
+        System.out.println("Deleting from end...");
+        NameList.deleteFromEnd();
+        NameList.display();
+
+        System.out.println("------Clear-------");
+        NameList.clear();
+        NameList.display();
+
     }
 }
