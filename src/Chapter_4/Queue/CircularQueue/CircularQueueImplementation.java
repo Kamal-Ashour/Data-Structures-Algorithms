@@ -1,7 +1,5 @@
 package Chapter_4.Queue.CircularQueue;
 
-import javax.imageio.metadata.IIOMetadataFormatImpl;
-
 public class CircularQueueImplementation {
     public static void main(String[] args) {
         CircularQueue<String> names = new CircularQueue<>(5);
