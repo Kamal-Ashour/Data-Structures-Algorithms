@@ -61,7 +61,7 @@ public class BinarySearchTree<T extends Comparable<T>> {
             minV = node.left.data;
             node = node.left;
         }
-        return minV
+        return minV;
     }
 
     public Node<T> InsertRec(Node<T> node, T data) {
