@@ -13,7 +13,7 @@ public class BubbleSort {
             }
         }
     }
-    private static void ptintArray(int[] array){
+    private static void printArray(int[] array){
         for (int i = 0; i < array.length ; i++) {
             System.out.print(array[i] + "-");
         }
@@ -23,9 +23,9 @@ public class BubbleSort {
     public static void main(String[] args) {
         int[] numbers= {5,6,1,3};
         System.out.println("Original Data ...");
-        ptintArray(numbers);
+        printArray(numbers);
         bubbleSort(numbers);
         System.out.println("Sorted Data ...");
-        ptintArray(numbers);
+        printArray(numbers);
     }
 }
