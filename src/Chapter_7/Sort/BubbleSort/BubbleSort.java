@@ -1,4 +1,4 @@
-package Chapter_7.Sort;
+package Chapter_7.Sort.BubbleSort;
 
 public class BubbleSort {
     public static void bubbleSort(int[] array){
@@ -13,7 +13,7 @@ public class BubbleSort {
             }
         }
     }
-    public static void ptintArray(int[] array){
+    private static void ptintArray(int[] array){
         for (int i = 0; i < array.length ; i++) {
             System.out.print(array[i] + "-");
         }
